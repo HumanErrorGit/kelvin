@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 128" role="img" aria-labelledby="stackup-title">
-  <title id="stackup-title">Kelvin / Stackup</title>
-  <defs>
-    <path id="letterforms" d="M8 7h21v47L65 7h26L53 57l40 64H67L39 76 29 89v32H8z M104 7h70v20h-48v25h37v20h-37v29h48v20h-70z M190 7h22v94h45v20h-67z M253 7h24l24 83 24-83h24l-37 114h-22z M364 7h22v114h-22z M405 7h20l45 71V7h21v114h-20l-45-60v60h-21z"/>
-    <clipPath id="upper"><path d="M0 0h512v58H0z"/></clipPath>
-    <clipPath id="lower"><path d="M0 64h512v64H0z"/></clipPath>
-  </defs>
-  <g clip-path="url(#upper)">
-    <use href="#letterforms" transform="translate(14)" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
-  </g>
-  <g clip-path="url(#lower)">
-    <use href="#letterforms" fill="currentColor"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="stackup-title" role="img" viewBox="0 0 512 128"><title id="stackup-title">Kelvin / Stackup</title><defs><path id="letterforms" d="M8 7h21v47L65 7h26L53 57l40 64H67L39 76 29 89v32H8z M104 7h70v20h-48v25h37v20h-37v29h48v20h-70z M190 7h22v94h45v20h-67z M253 7h24l24 83 24-83h24l-37 114h-22z M364 7h22v114h-22z M405 7h20l45 71V7h21v114h-20l-45-60v60h-21z"/><clipPath id="upper"><path d="M0 0h512v58H0z"/></clipPath><clipPath id="lower"><path d="M0 64h512v64H0z"/></clipPath></defs><g clip-path="url(#upper)"><use fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="3.5" href="#letterforms" transform="translate(14)"/></g><g clip-path="url(#lower)"><use fill="currentColor" href="#letterforms"/></g></svg>

@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 130" role="img" aria-labelledby="differential-title">
-  <title id="differential-title">Kelvin / Differential Pair</title>
-  <defs>
-    <path id="traces" d="M8 8v114m0-20 59-59m-38 38 41 41m11-38h67V70c0-15-11-26-26-26h-12c-17 0-29 12-29 28v21c0 17 12 29 29 29h30m28-114v92c0 13 9 22 22 22h6m10-78 36 78h8l36-78m20 0v78m30 0V44l13 13 13-13h21c18 0 33 15 33 33v45m-110-99V8"/>
-    <mask id="isolation" maskUnits="userSpaceOnUse" x="0" y="0" width="424" height="130">
-      <use href="#traces" fill="none" stroke="white" stroke-width="16" stroke-linecap="square" stroke-linejoin="round"/>
-      <use href="#traces" fill="none" stroke="black" stroke-width="6" stroke-linecap="butt" stroke-linejoin="round"/>
-    </mask>
-  </defs>
-  <rect width="424" height="130" fill="currentColor" mask="url(#isolation)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="differential-title" role="img" viewBox="0 0 424 130"><title id="differential-title">Kelvin / Differential Pair</title><defs><path id="traces" d="M8 8v114m0-20 59-59m-38 38 41 41m11-38h67V70c0-15-11-26-26-26h-12c-17 0-29 12-29 28v21c0 17 12 29 29 29h30m28-114v92c0 13 9 22 22 22h6m10-78 36 78h8l36-78m20 0v78m30 0V44l13 13 13-13h21c18 0 33 15 33 33v45m-110-99V8"/><mask id="isolation" width="424" height="130" x="0" y="0" maskUnits="userSpaceOnUse"><use fill="none" stroke="#fff" stroke-linecap="square" stroke-linejoin="round" stroke-width="16" href="#traces"/><use fill="none" stroke="#000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="6" href="#traces"/></mask></defs><rect width="424" height="130" fill="currentColor" mask="url(#isolation)"/></svg>

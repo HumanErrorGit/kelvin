@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 535 108" role="img" aria-labelledby="clearance-title">
-  <title id="clearance-title">Kelvin / Clearance</title>
-  <g fill="currentColor">
-    <path d="M0 4h23v48L71 4h31L57 49l48 55H74L42 68 23 87v17H0z M109 4h94v21h-71v16h55l-19 19h-36v23h71v21h-94z M218 4h23v68l-23 23z M218 104l21-21h57l-21 21z M281 4h26l32 73-15 26z M331 104l52-100h26l-52 100z M420 4h23v100h-23z M460 4h22l53 61v39h-20l-55-64z M460 52l23 27v25h-23z M512 4h23v49l-23-26z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="clearance-title" role="img" viewBox="0 0 535 108"><title id="clearance-title">Kelvin / Clearance</title><g fill="currentColor"><path d="M0 4h23v48L71 4h31L57 49l48 55H74L42 68 23 87v17H0z M109 4h94v21h-71v16h55l-19 19h-36v23h71v21h-94z M218 4h23v68l-23 23z M218 104l21-21h57l-21 21z M281 4h26l32 73-15 26z M331 104l52-100h26l-52 100z M420 4h23v100h-23z M460 4h22l53 61v39h-20l-55-64z M460 52l23 27v25h-23z M512 4h23v49l-23-26z"/></g></svg>

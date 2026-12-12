@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556 160" role="img" aria-labelledby="sweep-title">
-  <title id="sweep-title">Kelvin / Sweep</title>
-  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path stroke-width="13" d="M10 144C32 120 63 55 89 13M41 100C62 86 82 69 107 60M56 89c10 2 14 15 20 25 8 14 18 18 31 11 18-10 39-26 51-44 8-13 1-20-10-19-24 2-44 25-44 46 0 15 10 22 24 21 18-1 35-14 51-29 25-24 43-57 47-76 5-22-8-23-22-8-21 22-39 65-39 95 0 19 10 23 23 17 8-5 14-10 19-17"/>
-    <path stroke-width="13" d="M230 65c-9 16-19 41-16 61 12-3 39-32 64-64m31 7c-17 25-27 53-14 59 11 5 34-16 52-36l16-20-24 56m9-21c22-27 44-49 56-35 9 11-21 41-12 53 11 15 59-24 80-40"/>
-    <path stroke-width="12" d="m327 41 7-8"/>
-  </g>
-  <path fill="currentColor" d="M468 80c25-20 53-28 82-24-23 3-49 15-74 34z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="sweep-title" role="img" viewBox="0 0 556 160"><title id="sweep-title">Kelvin / Sweep</title><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="13" d="M10 144C32 120 63 55 89 13M41 100C62 86 82 69 107 60M56 89c10 2 14 15 20 25 8 14 18 18 31 11 18-10 39-26 51-44 8-13 1-20-10-19-24 2-44 25-44 46 0 15 10 22 24 21 18-1 35-14 51-29 25-24 43-57 47-76 5-22-8-23-22-8-21 22-39 65-39 95 0 19 10 23 23 17 8-5 14-10 19-17"/><path stroke-width="13" d="M230 65c-9 16-19 41-16 61 12-3 39-32 64-64m31 7c-17 25-27 53-14 59 11 5 34-16 52-36l16-20-24 56m9-21c22-27 44-49 56-35 9 11-21 41-12 53 11 15 59-24 80-40"/><path stroke-width="12" d="m327 41 7-8"/></g><path fill="currentColor" d="M468 80c25-20 53-28 82-24-23 3-49 15-74 34z"/></svg>

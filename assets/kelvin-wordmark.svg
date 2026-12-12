@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 152" role="img" aria-labelledby="title">
-  <title id="title">Kelvin</title>
-  <g fill="currentColor">
-    <path d="M0 0h25l5 5v98l54-54h37l-51 51 52 52H84l-36-36-18 18v18H0z"/>
-    <path fill-rule="evenodd" d="M174 47h19c32 0 51 19 51 48v15h-96c3 12 12 18 28 18h55l-24 24h-33c-35 0-57-21-57-52s22-53 57-53zm-26 43h67c-3-13-12-19-25-19h-13c-15 0-25 6-29 19z"/>
-    <path d="M257 0h25l5 5v103c0 12 6 19 17 19h10l16-16-25-62h31l27 65 29-65h33l-44 94c-3 6-7 9-14 9h-18l-8-18-18 18h-25c-26 0-41-13-41-40z"/>
-    <path d="M436 8h30v16l-10 10h-20zM436 49h30v103h-30z"/>
-    <path d="M484 49h26l4 11c10-9 22-13 37-13h14c30 0 47 17 47 48v57h-30V99c0-17-8-26-24-26h-12c-20 0-32 11-32 28v51h-30z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img" viewBox="0 0 612 152"><title id="title">Kelvin</title><g fill="currentColor"><path d="M0 0h25l5 5v98l54-54h37l-51 51 52 52H84l-36-36-18 18v18H0z"/><path fill-rule="evenodd" d="M174 47h19c32 0 51 19 51 48v15h-96c3 12 12 18 28 18h55l-24 24h-33c-35 0-57-21-57-52s22-53 57-53zm-26 43h67c-3-13-12-19-25-19h-13c-15 0-25 6-29 19z"/><path d="M257 0h25l5 5v103c0 12 6 19 17 19h10l16-16-25-62h31l27 65 29-65h33l-44 94c-3 6-7 9-14 9h-18l-8-18-18 18h-25c-26 0-41-13-41-40z"/><path d="M436 8h30v16l-10 10h-20zM436 49h30v103h-30z"/><path d="M484 49h26l4 11c10-9 22-13 37-13h14c30 0 47 17 47 48v57h-30V99c0-17-8-26-24-26h-12c-20 0-32 11-32 28v51h-30z"/></g></svg>

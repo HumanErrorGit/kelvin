@@ -85,7 +85,7 @@ impl Compositor<State> for ShellCompositor {
     }
 
     fn animating(&self) -> bool {
-        self.smoke.is_some() || self.canvas.animating()
+        self.smoke.is_some() || self.canvas.animating() || self.viewer3d.animating()
     }
 
     fn summary(&mut self, device: &wgpu::Device) -> Option<String> {

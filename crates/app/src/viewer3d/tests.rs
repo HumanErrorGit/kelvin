@@ -34,6 +34,20 @@ fn a_view_command_moves_the_camera_over_time_and_at_once_when_animation_is_off()
 
 
 #[test]
+fn issue_3_a_compass_turn_draws_each_frame_and_rebuilds_the_view_only_when_it_lands() {
+    let mut s = crate::shell::State::blank();
+    s.viewer3d.camera.interpolation_mode = CameraInterpolation::Bezier;
+    s.viewer3d.camera.set_t0_and_t1_current_t();
+    s.viewer3d.camera.view_command_t1(View3dType::Front);
+    s.viewer3d.request_start_moving_camera(DEFAULT_MOVING_SPEED);
+    let mut tx = rune::Tx::default();
+    assert!(!s.step_3d_camera(10.0, &mut tx) && !s.step_3d_camera(10.1, &mut tx), "a frame inside the turn moves only the camera");
+    assert!(s.viewer3d.moving.is_some());
+    assert!(s.step_3d_camera(10.6, &mut tx) && s.viewer3d.moving.is_none(), "the landing frame rebuilds the view once");
+    assert!(!s.step_3d_camera(10.7, &mut tx), "a camera at rest asks for nothing");
+}
+
+#[test]
 fn a_saved_view_matrix_brings_the_camera_back_to_the_same_view() {
     let mut viewer = Viewer3d::default();
     viewer.cfg.camera_animation_enabled = false;

@@ -23,10 +23,16 @@ struct Gpu {
 pub struct Viewer3dGpu {
     gpu: Option<Gpu>,
     preview: Option<Gpu>,
+    camera_moving: bool,
 }
 
 impl Viewer3dGpu {
+    pub fn animating(&self) -> bool {
+        self.camera_moving
+    }
+
     pub fn render(&mut self, f: &mut Frame<'_, State>) {
+        self.camera_moving = f.rt.state.viewer3d.moving.is_some();
         self.render_view(f);
         self.render_preview(f);
     }
@@ -112,7 +118,7 @@ impl Viewer3dGpu {
         if let Some(studio) = &mut gpu.studio {
             studio.release_targets();
         }
-        gpu.canvas.render(device, queue, f.encoder, &built.adapter, &built.lists, &viewer.camera, &viewer.gizmo, &highlighted, size, viewer.mouse_is_moving);
+        gpu.canvas.render(device, queue, f.encoder, &built.adapter, &built.lists, &viewer.camera, &viewer.gizmo, &highlighted, size, viewer.mouse_is_moving || viewer.moving.is_some());
     }
 
     pub fn composite(&mut self, device: &wgpu::Device, queue: &wgpu::Queue, pass: &mut wgpu::RenderPass<'_>, site: &EffectSite<'_>) -> bool {

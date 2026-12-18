@@ -532,6 +532,17 @@ impl State {
         viewer.running = Some(Running { result, stage });
     }
 
+    pub fn step_3d_camera(&mut self, now: f64, tx: &mut rune::Tx) -> bool {
+        if !self.viewer3d.step_move(now) {
+            return false;
+        }
+        if self.viewer3d.moving.is_some() {
+            tx.wake_after(std::time::Duration::ZERO);
+            return false;
+        }
+        true
+    }
+
     pub fn take_3d_scene_viewports(&mut self) -> bool {
         let viewer = &self.viewer3d;
         if !viewer.scene_viewports || viewer.built.is_none() || viewer.camera.window_size[0] <= 0 || viewer.moving.is_some() {

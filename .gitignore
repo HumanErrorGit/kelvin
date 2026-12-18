@@ -1,5 +1,36 @@
+# Rust build output
 /target
+**/*.rs.bk
+
+# Project caches and scratch files
 /corpus/cache
 *.png.new
-__pycache__/
 /crates/app/D:/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node (the site has its own .gitignore for node_modules and dist)
+node_modules/
+
+# Local secrets and overrides (site/.env holds public VITE_ values and stays tracked)
+.env.local
+.env.*.local
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
